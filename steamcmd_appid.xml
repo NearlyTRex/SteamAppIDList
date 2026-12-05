@@ -180480,7 +180480,7 @@
 		</app>
 		<app>
 			<appid>613400</appid>
-			<name>Sakeretsu</name>
+			<name>SAKERESTU</name>
 		</app>
 		<app>
 			<appid>613410</appid>
@@ -1634681,6 +1634681,10 @@
 		<app>
 			<appid>5520000</appid>
 			<name>ALOES Tactics - 4K Graphics Pack</name>
+		</app>
+		<app>
+			<appid>5580000</appid>
+			<name>Exponata Soundtrack</name>
 		</app>
 	</apps>
 </applist>
