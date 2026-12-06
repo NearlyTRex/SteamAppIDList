@@ -16,7 +16,7 @@ concurrency:
 jobs:
   lint:
     name: Lint
-    uses: NearlyTRex/Workflows/.github/workflows/lint.yml@a312ddd3b1f067963e825ffbab2cae8f82f6dcb1 # v0.2.29
+    uses: NearlyTRex/Workflows/.github/workflows/lint.yml@8d2df6641034b3c12bcea6ff8c0f2054e314fd9d # v0.2.32
     permissions:
       contents: read
 
@@ -25,7 +25,7 @@ jobs:
   # runs eslint over both.
   test:
     name: Tests
-    uses: NearlyTRex/Workflows/.github/workflows/python-ci.yml@a312ddd3b1f067963e825ffbab2cae8f82f6dcb1 # v0.2.29
+    uses: NearlyTRex/Workflows/.github/workflows/python-ci.yml@8d2df6641034b3c12bcea6ff8c0f2054e314fd9d # v0.2.32
     permissions:
       contents: read
     with:
