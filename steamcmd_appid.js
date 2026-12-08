@@ -121,11 +121,17 @@ async function scan(client, previous, options) {
   return names;
 }
 
+function isXmlChar(character) {
+  // Control characters aren't allowed in XML 1.0, even escaped; tab and line breaks are.
+  const code = character.codePointAt(0);
+  if (code < 0x20) {
+    return code === 0x09 || code === 0x0a || code === 0x0d;
+  }
+  return code !== 0xfffe && code !== 0xffff;
+}
+
 function xmlEscape(text) {
-  // Control characters aren't allowed in XML 1.0, even escaped.
-  return text
-    // eslint-disable-next-line no-control-regex -- matching them is the point
-    .replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f￾￿]/g, "")
+  return Array.from(text).filter(isXmlChar).join("")
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;");
