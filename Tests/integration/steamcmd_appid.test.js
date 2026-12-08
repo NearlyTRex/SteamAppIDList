@@ -143,6 +143,7 @@ test("the scan names apps, carries unnamed ones from the last list and stops pas
 
 test("names are made safe for XML", () => {
   assert.strictEqual(appid.xmlEscape("A\u0001B & <C>￿"), "AB &amp; &lt;C&gt;");
+  assert.strictEqual(appid.xmlEscape("a\tb\nc\rd\ufffe\u{1F600}"), "a\tb\nc\rd\u{1F600}");
 });
 
 test("the lists are written sorted by appid in json, csv and xml", (t) => {
