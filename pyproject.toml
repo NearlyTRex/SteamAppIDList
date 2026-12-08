@@ -2,6 +2,8 @@
 # node --test and its meta suite runs eslint, so there is no Python package to install.
 [tool.pytest.ini_options]
 testpaths = ["Tests"]
+# A parametrize list that comes back empty is a collection error, not a silent skip
+empty_parameter_set_mark = "fail_at_collect"
 
 [tool.testrex]
 js_sources = ["steamcmd_appid.js"]
