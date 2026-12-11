@@ -86,6 +86,10 @@
         "name": "Source SDK Base 2006"
       },
       {
+        "appid": 216,
+        "name": "The Orange Box"
+      },
+      {
         "appid": 218,
         "name": "Source SDK Base 2007"
       },
@@ -6575,7 +6579,7 @@
       },
       {
         "appid": 8870,
-        "name": "BioShock Infinite"
+        "name": "BioShock Infinite: Legacy Edition"
       },
       {
         "appid": 8880,
@@ -15659,7 +15663,7 @@
       },
       {
         "appid": 46370,
-        "name": "Rig 'n' Roll"
+        "name": "Rig'n'Roll"
       },
       {
         "appid": 46380,
@@ -41451,11 +41455,11 @@
       },
       {
         "appid": 230330,
-        "name": "FINAL FANTASY® XI: Ultimate Collection Seekers Edition NA"
+        "name": "FINAL FANTASY XI"
       },
       {
         "appid": 230350,
-        "name": "FINAL FANTASY® XI: Ultimate Collection Seekers Edition ROW"
+        "name": "FINAL FANTASY XI (ROW)"
       },
       {
         "appid": 230410,
@@ -99515,11 +99519,11 @@
       },
       {
         "appid": 409710,
-        "name": "BioShock Remastered"
+        "name": "BioShock: Legacy Edition"
       },
       {
         "appid": 409720,
-        "name": "BioShock 2 Remastered"
+        "name": "BioShock 2: Legacy Edition"
       },
       {
         "appid": 409730,
@@ -120348,6 +120352,10 @@
       {
         "appid": 467720,
         "name": "Roomie Romance"
+      },
+      {
+        "appid": 467730,
+        "name": "Dungeon Lord"
       },
       {
         "appid": 467740,
@@ -148455,7 +148463,7 @@
       },
       {
         "appid": 543360,
-        "name": "Relaxation balls"
+        "name": "Lentropy"
       },
       {
         "appid": 543380,
@@ -182430,6 +182438,10 @@
         "name": "SOS"
       },
       {
+        "appid": 619090,
+        "name": "Battle Pirates"
+      },
+      {
         "appid": 619100,
         "name": "Spirit Guide Crucible"
       },
@@ -203342,6 +203354,10 @@
         "name": "Galaxy Crash"
       },
       {
+        "appid": 658100,
+        "name": "Ace of Protectors 2"
+      },
+      {
         "appid": 658110,
         "name": "Sing Street: Cast Auditions - John Carney On Casting"
       },
@@ -218247,7 +218263,7 @@
       },
       {
         "appid": 699390,
-        "name": "Knife Club VR"
+        "name": "Knife Club"
       },
       {
         "appid": 699410,
@@ -219644,6 +219660,10 @@
       {
         "appid": 703441,
         "name": "NASCAR Heat 2 - September Toyota Free Pack 1 (challenge_septoy)(septoy_charlotte_c17_kylebusch)(Unlock_SEPToy)"
+      },
+      {
+        "appid": 703450,
+        "name": "One Man's Poison"
       },
       {
         "appid": 703460,
@@ -224243,7 +224263,7 @@
       },
       {
         "appid": 716570,
-        "name": "Spellburst"
+        "name": "Spellflurry"
       },
       {
         "appid": 716580,
@@ -323164,10 +323184,6 @@
       {
         "appid": 1000380,
         "name": "Rogue Reaper"
-      },
-      {
-        "appid": 1000390,
-        "name": "ValveTestApp1000390"
       },
       {
         "appid": 1000400,
@@ -464974,10 +464990,6 @@
         "name": "JumpMan"
       },
       {
-        "appid": 1417850,
-        "name": "ValveTestApp1417850"
-      },
-      {
         "appid": 1417860,
         "name": "ROBOTICS;NOTES ELITE & DaSH : Mini Soundtrack"
       },
@@ -508064,10 +508076,6 @@
       {
         "appid": 1551050,
         "name": "无名骑士"
-      },
-      {
-        "appid": 1551060,
-        "name": "ValveTestApp1551060"
       },
       {
         "appid": 1551080,
@@ -587796,10 +587804,6 @@
       {
         "appid": 1781660,
         "name": "Blast Brigade vs. the Evil Legion of Dr. Cread Soundtrack"
-      },
-      {
-        "appid": 1781680,
-        "name": "ValveTestApp1781680"
       },
       {
         "appid": 1781690,
@@ -1271998,10 +1272002,6 @@
         "name": "Foolish Mortals Soundtrack"
       },
       {
-        "appid": 4095690,
-        "name": "ValveTestApp4095690"
-      },
-      {
         "appid": 4095700,
         "name": "Jupiter's Orbit Demo"
       },
@@ -1377262,28 +1377262,12 @@
         "name": "ValveTestApp4471310"
       },
       {
-        "appid": 4471320,
-        "name": "ValveTestApp4471320"
-      },
-      {
         "appid": 4472230,
         "name": "ValveTestApp4472230"
       },
       {
         "appid": 4472240,
         "name": "ValveTestApp4472240"
-      },
-      {
-        "appid": 4472380,
-        "name": "ValveTestApp4472380"
-      },
-      {
-        "appid": 4472400,
-        "name": "ValveTestApp4472400"
-      },
-      {
-        "appid": 4472450,
-        "name": "ValveTestApp4472450"
       },
       {
         "appid": 4472460,
@@ -1378520,10 +1378504,6 @@
       {
         "appid": 4479370,
         "name": "ValveTestApp4479370"
-      },
-      {
-        "appid": 4479440,
-        "name": "ValveTestApp4479440"
       },
       {
         "appid": 4479510,
@@ -1425488,10 +1425468,6 @@
       {
         "appid": 4648190,
         "name": "ValveTestApp4648190"
-      },
-      {
-        "appid": 4648230,
-        "name": "ValveTestApp4648230"
       },
       {
         "appid": 4648290,
