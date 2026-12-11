@@ -87,6 +87,10 @@
 			<name>Source SDK Base 2006</name>
 		</app>
 		<app>
+			<appid>216</appid>
+			<name>The Orange Box</name>
+		</app>
+		<app>
 			<appid>218</appid>
 			<name>Source SDK Base 2007</name>
 		</app>
@@ -6576,7 +6580,7 @@
 		</app>
 		<app>
 			<appid>8870</appid>
-			<name>BioShock Infinite</name>
+			<name>BioShock Infinite: Legacy Edition</name>
 		</app>
 		<app>
 			<appid>8880</appid>
@@ -15660,7 +15664,7 @@
 		</app>
 		<app>
 			<appid>46370</appid>
-			<name>Rig 'n' Roll</name>
+			<name>Rig'n'Roll</name>
 		</app>
 		<app>
 			<appid>46380</appid>
@@ -41452,11 +41456,11 @@
 		</app>
 		<app>
 			<appid>230330</appid>
-			<name>FINAL FANTASY® XI: Ultimate Collection Seekers Edition NA</name>
+			<name>FINAL FANTASY XI</name>
 		</app>
 		<app>
 			<appid>230350</appid>
-			<name>FINAL FANTASY® XI: Ultimate Collection Seekers Edition ROW</name>
+			<name>FINAL FANTASY XI (ROW)</name>
 		</app>
 		<app>
 			<appid>230410</appid>
@@ -99516,11 +99520,11 @@
 		</app>
 		<app>
 			<appid>409710</appid>
-			<name>BioShock Remastered</name>
+			<name>BioShock: Legacy Edition</name>
 		</app>
 		<app>
 			<appid>409720</appid>
-			<name>BioShock 2 Remastered</name>
+			<name>BioShock 2: Legacy Edition</name>
 		</app>
 		<app>
 			<appid>409730</appid>
@@ -120349,6 +120353,10 @@
 		<app>
 			<appid>467720</appid>
 			<name>Roomie Romance</name>
+		</app>
+		<app>
+			<appid>467730</appid>
+			<name>Dungeon Lord</name>
 		</app>
 		<app>
 			<appid>467740</appid>
@@ -148456,7 +148464,7 @@
 		</app>
 		<app>
 			<appid>543360</appid>
-			<name>Relaxation balls</name>
+			<name>Lentropy</name>
 		</app>
 		<app>
 			<appid>543380</appid>
@@ -182431,6 +182439,10 @@
 			<name>SOS</name>
 		</app>
 		<app>
+			<appid>619090</appid>
+			<name>Battle Pirates</name>
+		</app>
+		<app>
 			<appid>619100</appid>
 			<name>Spirit Guide Crucible</name>
 		</app>
@@ -203343,6 +203355,10 @@
 			<name>Galaxy Crash</name>
 		</app>
 		<app>
+			<appid>658100</appid>
+			<name>Ace of Protectors 2</name>
+		</app>
+		<app>
 			<appid>658110</appid>
 			<name>Sing Street: Cast Auditions - John Carney On Casting</name>
 		</app>
@@ -218248,7 +218264,7 @@
 		</app>
 		<app>
 			<appid>699390</appid>
-			<name>Knife Club VR</name>
+			<name>Knife Club</name>
 		</app>
 		<app>
 			<appid>699410</appid>
@@ -219645,6 +219661,10 @@
 		<app>
 			<appid>703441</appid>
 			<name>NASCAR Heat 2 - September Toyota Free Pack 1 (challenge_septoy)(septoy_charlotte_c17_kylebusch)(Unlock_SEPToy)</name>
+		</app>
+		<app>
+			<appid>703450</appid>
+			<name>One Man's Poison</name>
 		</app>
 		<app>
 			<appid>703460</appid>
@@ -224244,7 +224264,7 @@
 		</app>
 		<app>
 			<appid>716570</appid>
-			<name>Spellburst</name>
+			<name>Spellflurry</name>
 		</app>
 		<app>
 			<appid>716580</appid>
@@ -323165,10 +323185,6 @@
 		<app>
 			<appid>1000380</appid>
 			<name>Rogue Reaper</name>
-		</app>
-		<app>
-			<appid>1000390</appid>
-			<name>ValveTestApp1000390</name>
 		</app>
 		<app>
 			<appid>1000400</appid>
@@ -464975,10 +464991,6 @@
 			<name>JumpMan</name>
 		</app>
 		<app>
-			<appid>1417850</appid>
-			<name>ValveTestApp1417850</name>
-		</app>
-		<app>
 			<appid>1417860</appid>
 			<name>ROBOTICS;NOTES ELITE &amp; DaSH : Mini Soundtrack</name>
 		</app>
@@ -508065,10 +508077,6 @@
 		<app>
 			<appid>1551050</appid>
 			<name>无名骑士</name>
-		</app>
-		<app>
-			<appid>1551060</appid>
-			<name>ValveTestApp1551060</name>
 		</app>
 		<app>
 			<appid>1551080</appid>
@@ -587797,10 +587805,6 @@
 		<app>
 			<appid>1781660</appid>
 			<name>Blast Brigade vs. the Evil Legion of Dr. Cread Soundtrack</name>
-		</app>
-		<app>
-			<appid>1781680</appid>
-			<name>ValveTestApp1781680</name>
 		</app>
 		<app>
 			<appid>1781690</appid>
@@ -1271999,10 +1272003,6 @@
 			<name>Foolish Mortals Soundtrack</name>
 		</app>
 		<app>
-			<appid>4095690</appid>
-			<name>ValveTestApp4095690</name>
-		</app>
-		<app>
 			<appid>4095700</appid>
 			<name>Jupiter's Orbit Demo</name>
 		</app>
@@ -1377263,28 +1377263,12 @@
 			<name>ValveTestApp4471310</name>
 		</app>
 		<app>
-			<appid>4471320</appid>
-			<name>ValveTestApp4471320</name>
-		</app>
-		<app>
 			<appid>4472230</appid>
 			<name>ValveTestApp4472230</name>
 		</app>
 		<app>
 			<appid>4472240</appid>
 			<name>ValveTestApp4472240</name>
-		</app>
-		<app>
-			<appid>4472380</appid>
-			<name>ValveTestApp4472380</name>
-		</app>
-		<app>
-			<appid>4472400</appid>
-			<name>ValveTestApp4472400</name>
-		</app>
-		<app>
-			<appid>4472450</appid>
-			<name>ValveTestApp4472450</name>
 		</app>
 		<app>
 			<appid>4472460</appid>
@@ -1378521,10 +1378505,6 @@
 		<app>
 			<appid>4479370</appid>
 			<name>ValveTestApp4479370</name>
-		</app>
-		<app>
-			<appid>4479440</appid>
-			<name>ValveTestApp4479440</name>
 		</app>
 		<app>
 			<appid>4479510</appid>
@@ -1425489,10 +1425469,6 @@
 		<app>
 			<appid>4648190</appid>
 			<name>ValveTestApp4648190</name>
-		</app>
-		<app>
-			<appid>4648230</appid>
-			<name>ValveTestApp4648230</name>
 		</app>
 		<app>
 			<appid>4648290</appid>
