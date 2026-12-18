@@ -90575,6 +90575,10 @@
 			<name>8-Bit Adventures - Soundtrack + Composer's Selection</name>
 		</app>
 		<app>
+			<appid>387180</appid>
+			<name>Desk Dragon</name>
+		</app>
+		<app>
 			<appid>387190</appid>
 			<name>Steam Marines 2 - Original Soundtrack (OST)</name>
 		</app>
@@ -143129,6 +143133,10 @@
 		<app>
 			<appid>530870</appid>
 			<name>Empyrion - Galactic Survival Dedicated Server</name>
+		</app>
+		<app>
+			<appid>530880</appid>
+			<name>Scrap Runners</name>
 		</app>
 		<app>
 			<appid>530890</appid>
@@ -204543,6 +204551,10 @@
 			<name>The IOTA Project</name>
 		</app>
 		<app>
+			<appid>660530</appid>
+			<name>Sole Strikers</name>
+		</app>
+		<app>
 			<appid>660540</appid>
 			<name>Miss Monochrome: DISKJOCKEY</name>
 		</app>
@@ -229232,7 +229244,7 @@
 		</app>
 		<app>
 			<appid>729610</appid>
-			<name>聖剣レイヴランシル物語　</name>
+			<name>HolySwordRaveranciel＆HolySwordRaveranciel+(Plus)Episode1,2,3,4,5</name>
 		</app>
 		<app>
 			<appid>729620</appid>
