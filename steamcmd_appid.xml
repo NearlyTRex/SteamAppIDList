@@ -6172,7 +6172,7 @@
 		</app>
 		<app>
 			<appid>7670</appid>
-			<name>BioShock</name>
+			<name>BioShock (2007)</name>
 		</app>
 		<app>
 			<appid>7680</appid>
@@ -6580,7 +6580,7 @@
 		</app>
 		<app>
 			<appid>8870</appid>
-			<name>BioShock Infinite: Legacy Edition</name>
+			<name>BioShock Infinite</name>
 		</app>
 		<app>
 			<appid>8880</appid>
@@ -99524,11 +99524,11 @@
 		</app>
 		<app>
 			<appid>409710</appid>
-			<name>BioShock: Legacy Edition</name>
+			<name>BioShock Remastered</name>
 		</app>
 		<app>
 			<appid>409720</appid>
-			<name>BioShock 2: Legacy Edition</name>
+			<name>BioShock 2 Remastered</name>
 		</app>
 		<app>
 			<appid>409730</appid>
