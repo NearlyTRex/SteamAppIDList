@@ -112631,6 +112631,10 @@
 			<name>GUNS UP!</name>
 		</app>
 		<app>
+			<appid>446170</appid>
+			<name>Earthrise | First Impact</name>
+		</app>
+		<app>
 			<appid>446240</appid>
 			<name>Trawl</name>
 		</app>
@@ -167380,7 +167384,7 @@
 		</app>
 		<app>
 			<appid>587930</appid>
-			<name>Under a Desert Sun</name>
+			<name>Under a Desert Sun VR</name>
 		</app>
 		<app>
 			<appid>587970</appid>
@@ -183716,7 +183720,7 @@
 		</app>
 		<app>
 			<appid>622290</appid>
-			<name>1 multi screen media player gallery video wall photo slideshow wizard app</name>
+			<name>AVOlight Space Tits Games Media Player Browser</name>
 		</app>
 		<app>
 			<appid>622300</appid>
@@ -185136,7 +185140,7 @@
 		</app>
 		<app>
 			<appid>625290</appid>
-			<name>AVOlight.Space (Multi-Screen Media Player) Demo</name>
+			<name>AVOlight.Space Demo</name>
 		</app>
 		<app>
 			<appid>625320</appid>
@@ -220733,6 +220737,10 @@
 		<app>
 			<appid>706450</appid>
 			<name>Trainz Route: Coal Country</name>
+		</app>
+		<app>
+			<appid>706470</appid>
+			<name>Galdmaril</name>
 		</app>
 		<app>
 			<appid>706480</appid>
