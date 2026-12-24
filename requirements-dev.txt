@@ -55,6 +55,16 @@ isort==9.0.2 \
     --hash=sha256:f7a9efeb3689c7327a0d637eb4e12691e8d5ab1297caee997b144dc595ccb93f \
     --hash=sha256:f7c2fa33e1c9fbcf9fd639997e4550515c0b712b52ed70a059124a5247825480
     # via pylint
+jscpd==5.4.4 \
+    --hash=sha256:35ac572b4cb8f1c942145dfe4537aeb013361f3e48e613b225c7a967df8ffd5b \
+    --hash=sha256:37e70cd7ffa1d0bdd2b06bebe53363261e52e5670fffad4b4ad1c5f214c20084 \
+    --hash=sha256:74342c262fccae0bb4f4bba076f92a3a50936190470382b098609bc8e980b935 \
+    --hash=sha256:77907f4869f63d910be16c1ed4733bab4d735a110ea675f7cd476b44035451c3 \
+    --hash=sha256:973e44535baa011e4bccf448e50373cceb8ea48af4f810c0470790d2dc2463ad \
+    --hash=sha256:ba6a110fa06e2cc885368cf33f317f1e8bf7244b05b4d027f9079714745006cf \
+    --hash=sha256:bebbbc2e3b487293024955dc209a90276ab7ebc5d96bc3f3a0c4208a538e51ac \
+    --hash=sha256:d5f1ca45e3441065f07e945b1fb19f12c561faa14de9bebbd329ee066b64b2e9
+    # via pytest-testrex
 mccabe==0.7.0 \
     --hash=sha256:348e0240c33b60bbdf4e523192ef919f28cb2c3d7d5c7794f74009290f236325 \
     --hash=sha256:6c2d30ab6be0e4a46919781807b4f0d834ebdd6c6e3dca0bda5a15f863427b6e
@@ -89,9 +99,9 @@ pytest==9.2.0 \
     # via
     #   -r requirements-dev.in
     #   pytest-testrex
-pytest-testrex==0.1.13 \
-    --hash=sha256:2616ab86f42cf06a489d2963d262b807a2771755bf94a35baf7dded6754c41c0 \
-    --hash=sha256:89c7a5c57e3e039ea3c6c7fcc50e4a68df0591aa8bacfed67449cb0b7777752a
+pytest-testrex==0.1.16 \
+    --hash=sha256:a49d5e7460e069329e82e915458f2c74d2f2d31bfd0c21c312e74ae761329511 \
+    --hash=sha256:f87443c67f4cfe86dc32514d3557b704cfc716617d3b1a76bcbfc60fb56e4b48
     # via -r requirements-dev.in
 tomlkit==0.15.2 \
     --hash=sha256:05562412163a3037b94497385fb7f9204c637bc605af7a48199e41cf2272f437 \

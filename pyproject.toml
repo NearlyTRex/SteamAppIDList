@@ -7,3 +7,12 @@ empty_parameter_set_mark = "fail_at_collect"
 
 [tool.testrex]
 js_sources = ["steamcmd_appid.js"]
+# How the script is structured, from pytest-testrex's design and architecture rules
+architecture_sources = ["steamcmd_appid.js"]
+design_sources = ["steamcmd_appid.js"]
+# Checked by the TypeScript compiler, from package.json
+js_type_sources = ["steamcmd_appid.js"]
+
+[tool.testrex.baseline]
+# scan(), one line over the limit; lowered when it is split, never raised
+function-size = 1
