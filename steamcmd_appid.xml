@@ -54191,6 +54191,10 @@
 			<name>Unclaimed World</name>
 		</app>
 		<app>
+			<appid>284120</appid>
+			<name>SHELLFALL</name>
+		</app>
+		<app>
 			<appid>284140</appid>
 			<name>Majestic Nights</name>
 		</app>
@@ -183720,7 +183724,7 @@
 		</app>
 		<app>
 			<appid>622290</appid>
-			<name>AVOlight Space Tits Games Media Player Browser</name>
+			<name>AVOlight.Space (Steam Bundle)</name>
 		</app>
 		<app>
 			<appid>622300</appid>
@@ -185140,7 +185144,7 @@
 		</app>
 		<app>
 			<appid>625290</appid>
-			<name>AVOlight.Space Demo</name>
+			<name>AVOlight.Space (Steam Bundle) Demo</name>
 		</app>
 		<app>
 			<appid>625320</appid>
