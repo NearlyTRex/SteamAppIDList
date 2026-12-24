@@ -22,6 +22,8 @@ jobs:
     uses: NearlyTRex/Workflows/.github/workflows/security.yml@4bcb85e6203f80865d6c513e006b60c9c70c86a1 # v0.2.38
     permissions:
       contents: read
+    with:
+      pip-audit-files: requirements-dev.txt
 
   codeql:
     name: CodeQL
