@@ -16,16 +16,19 @@ concurrency:
 jobs:
   lint:
     name: Lint
-    uses: NearlyTRex/Workflows/.github/workflows/lint.yml@8d2df6641034b3c12bcea6ff8c0f2054e314fd9d # v0.2.32
+    uses: NearlyTRex/Workflows/.github/workflows/lint.yml@4bcb85e6203f80865d6c513e006b60c9c70c86a1 # v0.2.38
     permissions:
       contents: read
+    with:
+      # Logic belongs in a script that can be tested
+      inline-scripts: true
 
   # node --test runs Tests/integration/*.test.js through pytest-testrex, which
   # must reach every statement and branch of the script, and whose meta suite
   # runs eslint over both.
   test:
     name: Tests
-    uses: NearlyTRex/Workflows/.github/workflows/python-ci.yml@8d2df6641034b3c12bcea6ff8c0f2054e314fd9d # v0.2.32
+    uses: NearlyTRex/Workflows/.github/workflows/python-ci.yml@4bcb85e6203f80865d6c513e006b60c9c70c86a1 # v0.2.38
     permissions:
       contents: read
     with:
@@ -33,3 +36,14 @@ jobs:
       coverage: false
       js-coverage-source: steamcmd_appid.js
       js-coverage-branch: true
+
+  # The one check to require: it fails unless every job above passed
+  passed:
+    name: CI Passed
+    needs: [lint, test]
+    if: always()
+    uses: NearlyTRex/Workflows/.github/workflows/checks-passed.yml@4bcb85e6203f80865d6c513e006b60c9c70c86a1 # v0.2.38
+    permissions:
+      contents: read
+    with:
+      needs: ${{ toJSON(needs) }}

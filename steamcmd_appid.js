@@ -39,7 +39,7 @@ function patchEmptyApps(client) {
     if (emsg !== SteamUser.EMsg.ClientPICSProductInfoRequest || !callback) {
       return send.call(this, emsgOrHeader, body, callback);
     }
-    return send.call(this, emsgOrHeader, body, function (response, ...rest) {
+    return send.call(this, emsgOrHeader, body, /** @this {any} */ function (response, ...rest) {
       for (const app of response?.apps ?? []) {
         if (!app.buffer) app.buffer = EMPTY_APPINFO;
       }
@@ -70,10 +70,11 @@ async function retry(what, fn, options) {
     try {
       return await withTimeout(fn(), what, options.timeoutMs);
     } catch (err) {
+      const { message } = /** @type {Error} */ (err);
       if (attempt === options.attempts) {
-        throw new Error(`${what} failed ${options.attempts} times: ${err.message}`);
+        throw new Error(`${what} failed ${options.attempts} times: ${message}`);
       }
-      console.warn(`${what} failed (${err.message}), retrying`);
+      console.warn(`${what} failed (${message}), retrying`);
       await new Promise((resolve) => setTimeout(resolve, options.retryDelayMs * attempt));
     }
   }
