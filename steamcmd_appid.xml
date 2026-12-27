@@ -14312,7 +14312,7 @@
 		</app>
 		<app>
 			<appid>40000</appid>
-			<name>Fallen Earth</name>
+			<name>Fallen Earth Online</name>
 		</app>
 		<app>
 			<appid>40002</appid>
@@ -173736,7 +173736,7 @@
 		</app>
 		<app>
 			<appid>601250</appid>
-			<name>Micronomicon: Heroes</name>
+			<name>Kings Hero 2: Turn-Based RPG</name>
 		</app>
 		<app>
 			<appid>601260</appid>
@@ -1289983,6 +1289983,10 @@
 			<name>BACKROOMS: Research</name>
 		</app>
 		<app>
+			<appid>4160070</appid>
+			<name>Second Sun - Blood Brothers</name>
+		</app>
+		<app>
 			<appid>4160120</appid>
 			<name>The Killing Stone Playtest</name>
 		</app>
@@ -1514191,6 +1514195,10 @@
 			<name>My Army Getting Stronger</name>
 		</app>
 		<app>
+			<appid>4980000</appid>
+			<name>Worldmage</name>
+		</app>
+		<app>
 			<appid>4980010</appid>
 			<name>Outono Adventures</name>
 		</app>
@@ -1634681,6 +1634689,10 @@
 		<app>
 			<appid>5520000</appid>
 			<name>ALOES Tactics - 4K Graphics Pack</name>
+		</app>
+		<app>
+			<appid>5540030</appid>
+			<name>蓬莱</name>
 		</app>
 		<app>
 			<appid>5580000</appid>
