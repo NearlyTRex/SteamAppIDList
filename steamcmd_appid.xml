@@ -84839,6 +84839,10 @@
 			<name>Berlin S-Bahn BR 481</name>
 		</app>
 		<app>
+			<appid>371480</appid>
+			<name>Burshi: The Dawnsong Saga</name>
+		</app>
+		<app>
 			<appid>371490</appid>
 			<name>Amerikanische Stadthäuser</name>
 		</app>
@@ -107576,7 +107580,7 @@
 		</app>
 		<app>
 			<appid>432390</appid>
-			<name>Weekend Drive</name>
+			<name>Kaiju Drive</name>
 		</app>
 		<app>
 			<appid>432410</appid>
